@@ -1,0 +1,130 @@
+DataSentinelAI/
+│
+├── app/
+│   ├── streamlit_app.py
+│   ├── utils
+│   │     ├── ui.py
+│   ├── assets
+│   │    ├── styles.css
+│   ├── pages/
+│   │   ├── Upload.py
+│   │   ├── Dataset_Overview.py
+│   │   ├── Visualization_Studio.py
+│   │   ├── AI_Insights.py
+│   │   └── Query_Assistant.py
+│
+├── api/
+│   ├── main.py
+│   ├── routes/a
+│   │   ├── analyze.py
+│   │   ├── visualize.py
+│   │   └── insights.py
+│
+├── core/
+│   │
+│   ├── ingestion/
+│   │   ├── loader.py
+│   │   ├── input_validator.py
+│   │   └── schema_detector.py
+│   │
+│   ├── profiling/
+│   │   └── profiler.py
+│   │
+│   ├── validation/
+│   │   └── structural_checks.py
+│   │
+│   ├── semantics/
+│   │   └── nlp_analysis.py
+│   │
+│   ├── missingness/
+│   │   └── missingness.py
+│   │
+│   ├── drift/
+│   │   └── drift_detector.py
+│   │
+│   ├── scoring/
+│   │   └── trust_score.py
+│   │
+│   └── recommendation/
+│       └── recommender.py
+│
+├── ml/
+│   ├── feature_extraction.py
+│   ├── model.py
+│   ├── ml_controller.py
+│   ├── model_store.py
+│   └── training_history.py
+│
+├── intelligence/
+│   │
+│   ├── quality_engine.py
+│   │
+│   ├── dataset_classifier.py
+│   │
+│   ├── workflow_router.py
+│   │
+│   ├── insight_engine.py
+│   │
+│   ├── query_engine.py
+│   │
+│   └── explanation_engine.py
+│
+├── visualization/
+│   │
+│   ├── chart_recommender.py
+│   │
+│   ├── chart_builder.py
+│   │
+│   ├── chart_explainer.py
+│   │
+│   ├── plot_factory.py
+│   │
+│   └── plots.py
+│
+├── llm/
+│   │
+│   ├── openai_client.py
+│   │
+│   ├── prompt_templates.py
+│   │
+│   ├── dataset_summary.py
+│   │
+│   ├── business_insights.py
+│   │
+│   └── visualization_reasoning.py
+│
+├── memory/
+│   │
+│   ├── session_store.py
+│   │
+│   ├── project_store.py
+│   │
+│   ├── report_store.py
+│   │
+│   └── feedback_store.py
+│
+├── reports/
+│   │
+│   ├── pdf/
+│   ├── html/
+│   ├── json/
+│   └── charts/
+│
+├── tests/
+│   ├── unit/
+│   ├── integration/
+│   └── datasets/
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── samples/
+│
+├── config/
+│   ├── settings.py
+│   └── constants.py
+│   └── settings.yaml
+│
+├── requirements.txt
+├── README.md
+└── .env

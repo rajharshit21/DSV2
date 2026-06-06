@@ -1,0 +1,19 @@
+{
+    "cSpell.words": [
+        "crosstab",
+        "dotenv",
+        "fastapi",
+        "joblib",
+        "matplotlib",
+        "numpy",
+        "openpyxl",
+        "pearsonr",
+        "plotly",
+        "pyyaml",
+        "samp",
+        "scikit",
+        "scipy",
+        "streamlit",
+        "uvicorn"
+    ]
+}

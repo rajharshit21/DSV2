@@ -1,0 +1,115 @@
+/* ======================================================
+   GLOBAL
+====================================================== */
+
+html,
+body,
+[data-testid="stAppViewContainer"] {
+    background: #050505;
+    color: #ffffff;
+}
+
+/* ======================================================
+   SIDEBAR
+====================================================== */
+
+[data-testid="stSidebar"] {
+    background: #0f172a;
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ======================================================
+   METRIC CARDS
+====================================================== */
+
+[data-testid="metric-container"] {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 18px;
+    border-radius: 18px;
+    backdrop-filter: blur(12px);
+}
+
+/* ======================================================
+   BUTTONS
+====================================================== */
+
+.stButton>button {
+
+    width: 100%;
+
+    border-radius: 12px;
+
+    border: none;
+
+    background: linear-gradient(90deg,
+            #06b6d4,
+            #2563eb);
+
+    color: white;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.stButton>button:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 0 20px rgba(34, 211, 238, 0.35);
+}
+
+/* ======================================================
+   HERO
+====================================================== */
+
+.hero-container {
+    text-align: center;
+    padding: 30px;
+}
+
+.hero-title {
+
+    font-size: 3rem;
+
+    font-weight: 800;
+
+    background:
+        linear-gradient(90deg,
+            #22d3ee,
+            #60a5fa);
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+
+    color: #94a3b8;
+
+    margin-top: 10px;
+}
+
+/* ======================================================
+   FEATURE CARDS
+====================================================== */
+
+.feature-card {
+
+    background:
+        rgba(255, 255, 255, 0.04);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.08);
+
+    padding: 24px;
+
+    border-radius: 18px;
+
+    min-height: 180px;
+
+    backdrop-filter: blur(10px);
+}

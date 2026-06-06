@@ -1,0 +1,19 @@
+app_name: DataSentinel AI
+
+version: 2.0.0
+
+max_upload_size_mb: 200
+
+supported_formats:
+  - csv
+  - xlsx
+
+openai_model: gpt-5.5
+
+risk_threshold: 0.75
+
+enable_ml: true
+
+enable_openai: true
+
+default_dataset_type: general
