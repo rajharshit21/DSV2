@@ -30,7 +30,6 @@ class Settings:
         if cls._settings is None:
 
             if not SETTINGS_FILE.exists():
-
                 raise FileNotFoundError(
                     f"Missing configuration file: "
                     f"{SETTINGS_FILE}"
@@ -54,7 +53,6 @@ class Settings:
         key: str,
         default=None
     ):
-
         settings = cls.load()
 
         return settings.get(
@@ -75,7 +73,6 @@ class Settings:
 # =====================================================
 
 def get_app_name():
-
     return Settings.get(
         "app_name",
         "DataSentinel AI"
@@ -83,7 +80,6 @@ def get_app_name():
 
 
 def get_max_upload_size():
-
     return Settings.get(
         "max_upload_size_mb",
         200
@@ -91,7 +87,6 @@ def get_max_upload_size():
 
 
 def get_supported_formats():
-
     return Settings.get(
         "supported_formats",
         ["csv"]
@@ -99,7 +94,6 @@ def get_supported_formats():
 
 
 def get_openai_model():
-
     return Settings.get(
         "openai_model",
         "gpt-5.5"
@@ -107,7 +101,6 @@ def get_openai_model():
 
 
 def get_risk_threshold():
-
     return Settings.get(
         "risk_threshold",
         0.75

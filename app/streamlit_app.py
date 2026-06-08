@@ -1,28 +1,22 @@
 # app/streamlit_app.py
-
-import streamlit as st
-
-
+from app.utils.ui import load_css
 from config.settings import get_app_name
-
+import streamlit as st
 import sys
 from pathlib import Path
-from app.utils.ui import load_css
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
 
 load_css()
 
-ROOT_DIR = Path(__file__).resolve().parent.parent
-
-if str(ROOT_DIR) not in sys.path:
-    sys.path.insert(0, str(ROOT_DIR))
-
-print("ROOT:", ROOT_DIR)
+print("ROOT:", ROOT)
 print("SYS PATH OK")
+
 # =====================================================
 # PAGE CONFIG
 # =====================================================
-
-
 
 st.set_page_config(
     page_title="DataSentinel AI",
@@ -35,8 +29,6 @@ st.set_page_config(
 # =====================================================
 # CSS LOADER
 # =====================================================
-
-
 
 
 # =====================================================
@@ -69,7 +61,7 @@ with st.sidebar:
 
     st.markdown(
         """
-        # 🧠 DataSentinel AI
+        #  DataSentinel AI
 
         AI-Powered Data Science Copilot
         """
