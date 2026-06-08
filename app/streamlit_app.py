@@ -1,9 +1,9 @@
 # app/streamlit_app.py
+import sys
+from pathlib import Path
 from app.utils.ui import load_css
 from config.settings import get_app_name
 import streamlit as st
-import sys
-from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
